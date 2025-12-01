@@ -1,0 +1,47 @@
+/*CSS Reset*/
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/*Página Toda*/
+body{
+    background: linear-gradient(135deg,#57C785,#EDDD53) fixed;
+    font-family: Verdana, Tahoma, sans-serif;
+}
+
+/*Elementos Específicos*/
+
+main{
+     background-color: aliceblue;
+    padding: 20px;
+    width: 400px;
+    max-width: 90%;
+    margin: 40px auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    text-align: center;
+}
+
+main h1{
+    font-size: 20px;
+    font-weight: normal;
+    padding: 10px;
+}
+
+main label{
+    display: block;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+main button{
+    display: block;
+    margin: 10px auto;
+}
+
+main p{
+    padding: 5px;
+    font-weight: bold;
+}
